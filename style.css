@@ -1,0 +1,82 @@
+/* Hero section */
+.hero {
+  height: 60vh;
+  background: url("assets/hero-bg.jpg") no-repeat center center/cover;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+
+/* Movie cards */
+.movie-card {
+  background: #1e1e1e;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card img {
+  border-bottom: 3px solid #ffc107;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+}
+
+.card-body h5 {
+  color: #ffc107;
+}
+
+/* Reviews */
+.review {
+  background: #2a2a2a;
+  border-left: 4px solid #ffc107;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+/* Star rating system */
+.star-rating i {
+  font-size: 1.5rem;
+  color: #bbb;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.star-rating i.selected,
+.star-rating i:hover,
+.star-rating i:hover ~ i {
+  color: #ffc107;
+}
+/* Ensure all text inside movie cards is visible */
+.movie-card .card-text,
+.movie-card h6,
+.movie-card p,
+.movie-card .review {
+  color: #e0e0e0 !important; /* light gray for readability */
+}
+
+/* Make "User Reviews:" stand out */
+.movie-card h6 {
+  color: #ffffff !important; /* bright white */
+  margin-top: 10px;
+}
+
+/* Genre badges already look fine, but can enhance */
+.badge {
+  font-size: 0.8rem;
+  padding: 5px 10px;
+}
+/* Fix review text color */
+.movie-card .review {
+  color: #f1f1f1 !important;   /* bright white for user reviews */
+}
+
+/* Fix "No reviews yet" placeholder */
+.movie-card em {
+  color: #bbbbbb !important;   /* soft gray so it's visible */
+  font-style: italic;
+}
